@@ -1,0 +1,1 @@
+Micro-frontends are small applications mostly divided by subdomain or functionality working together to deliver a larger application.
